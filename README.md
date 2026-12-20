@@ -36,6 +36,8 @@
 | [scripts/memory_health.py](scripts/memory_health.py) | MEMORY 容量与引用完整性检查（只读） |
 | [DISCUSSION.md](DISCUSSION.md) | 欢迎讨论的问题清单 |
 
+姊妹仓：[muse-status-dashboard](../muse-status-dashboard) —— 状态检测空间的四卡仪表盘规格、搭建指令与零模型采集脚本，单独分享。
+
 ## 怎么借鉴
 
 1. 先读架构与记忆两篇，决定你的分层和容量上限；
