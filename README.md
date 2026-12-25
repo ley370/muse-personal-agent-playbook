@@ -30,6 +30,7 @@
 | [docs/memory-system.md](docs/memory-system.md) | 记忆分层、容量上限、场景生命周期、维护权限 |
 | [docs/privacy-authorization.md](docs/privacy-authorization.md) | 数据分级、授权门禁、公开推送流程 |
 | [docs/monitoring-and-token.md](docs/monitoring-and-token.md) | 状态检测四项、三层节奏、Token 与负荷平衡 |
+| [docs/conversation-naming-and-rotation.md](docs/conversation-naming-and-rotation.md) | 对话命名（大类·小类·主题｜NN）、切换轮换阈值、五字段交接：省 Token、防遗忘 |
 | [docs/maintenance.md](docs/maintenance.md) | 技能生命周期、规则剪定、定期检查清单 |
 | [templates/](templates/) | 可改写的 AGENTS / SOUL / MEMORY / 场景 / 规则模板 |
 | [scripts/privacy_scan.py](scripts/privacy_scan.py) | 公开推送前的隐私扫描脚本（只读） |
