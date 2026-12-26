@@ -20,6 +20,8 @@
 5. **机械活脚本化**：体检、盘点、同步优先用零模型脚本；模型只处理需要语义判断的部分。
 6. **监控只监控 Agent 自身**：对话情况、Token 消耗、AI 状态、运行主机状态四项分层检测，不扩大到无关设备。
 7. **公开前先脱敏扫描**：先列清单、跑隐私扫描、给主人看 diff，获批后才推送。
+8. **主聊是通知栏**：实质工作进侧聊，主聊单条 ≤3 行只报事项与去向，紧急提醒不被长报告埋没。
+9. **轮换懒触发**：达到轮换条件只标记，用户下一条消息才建新聊交接；无后续不建空聊。
 
 ## 目录
 
@@ -30,7 +32,9 @@
 | [docs/memory-system.md](docs/memory-system.md) | 记忆分层、容量上限、场景生命周期、维护权限 |
 | [docs/privacy-authorization.md](docs/privacy-authorization.md) | 数据分级、授权门禁、公开推送流程 |
 | [docs/monitoring-and-token.md](docs/monitoring-and-token.md) | 状态检测四项、三层节奏、Token 与负荷平衡 |
-| [docs/conversation-naming-and-rotation.md](docs/conversation-naming-and-rotation.md) | 对话命名（大类·小类·主题｜NN）、切换轮换阈值、五字段交接：省 Token、防遗忘 |
+| [docs/conversation-naming-and-rotation.md](docs/conversation-naming-and-rotation.md) | 对话命名（大类·小类·主题｜NN）、待轮换懒触发、五字段交接：省 Token、防遗忘 |
+| [docs/main-chat-and-notification-routing.md](docs/main-chat-and-notification-routing.md) | 主聊极简格式、通知投递分级、合并去重与度量 |
+| [docs/tool-output-and-cron-tiers.md](docs/tool-output-and-cron-tiers.md) | 工具输出截断上限、溢出处置、Cron Tier0–2 三层剥离 |
 | [docs/maintenance.md](docs/maintenance.md) | 技能生命周期、规则剪定、定期检查清单 |
 | [templates/](templates/) | 可改写的 AGENTS / SOUL / MEMORY / 场景 / 规则模板 |
 | [scripts/privacy_scan.py](scripts/privacy_scan.py) | 公开推送前的隐私扫描脚本（只读） |
@@ -57,6 +61,12 @@
 - 反馈请附使用规模与实测依据，推测请标注；贴配置片段前先脱敏，勿贴账号、凭据、内网地址与个人项目细节。
 
 细则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 更新记录
+
+- 2026-12-26：待轮换懒触发与命名通用规则优化、主聊极简与通知路由、工具输出截断与 Cron 三层剥离、A/B 执行分档与外发逐个授权、符号命名空间、状态检测唤醒次数压降；模板同步。
+- 2026-12-26（早）：对话命名、切换与轮换专篇。
+- 2026-12-20：首版公开。
 
 ## 来源与致谢
 
